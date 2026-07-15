@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37027.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CsvProcessing.Api", "CsvProcessing.Api.csproj", "{F32D07D5-1442-7F76-6D40-2743E6025CF2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F32D07D5-1442-7F76-6D40-2743E6025CF2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F32D07D5-1442-7F76-6D40-2743E6025CF2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F32D07D5-1442-7F76-6D40-2743E6025CF2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F32D07D5-1442-7F76-6D40-2743E6025CF2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6D7B8AAD-7642-4104-B9F8-91791243CEED}
+	EndGlobalSection
+EndGlobal
